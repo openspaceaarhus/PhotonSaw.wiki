@@ -1,9 +1,13 @@
 This is a quick description of the PhotonSaw project and an index to the rest of the wiki.
 
 Rough timeline:
+
 0 Buy 80 Watt CO2 LASER and PSU and play around with it (ETA: 2/10).
+
 0 Buy proper optics
+
 0 Build machine.
+
 0 Build electronics.
 
 Electronics and software stack:
