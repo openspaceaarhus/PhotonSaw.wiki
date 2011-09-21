@@ -2,13 +2,10 @@ This is a quick description of the PhotonSaw project and an index to the rest of
 
 Rough timeline:
 
-0 Buy 80 Watt CO2 LASER and PSU and play around with it (ETA: 2/10).
-
-0 Buy proper optics
-
-0 Build machine.
-
-0 Build electronics.
+1. Buy 80 Watt CO2 LASER and PSU and play around with it (ETA: 2/10).
+1. Buy proper optics
+1. Build machine.
+1. Build electronics.
 
 Electronics and software stack:
 0 CLient: Inkscape or any other drawing program that talks to CUPS or postscript.
