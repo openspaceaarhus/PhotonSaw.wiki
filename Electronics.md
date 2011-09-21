@@ -5,7 +5,7 @@ This is the users own machine, running Inkscape or any other drawing program tha
 Alternatively any program can be used to generate postscript or pdf which can be uploaded via the web interface.
 
 ## Server
-The server will be a small Linux machine sitting inside the laser cabinet itself, jobs are submitted via CPUS as print jobs, uploaded via the web interface or delivered via USB stick.
+The server will be a small Linux machine sitting inside the laser cabinet itself, jobs are submitted via CUPS as print jobs, uploaded via the web interface or delivered via USB stick.
 
 CUPS (generic printer interface for unixen) uses Ghostscript (turns vectors and rasters in postscript into gcode) which can then be stored, ready for lasering.
 
