@@ -1,10 +1,10 @@
 Hej, jeg skriver fordi jeg søger sponsorer til et projekt under Open Space Aarhus (OSAA).
  
-OSAA er Danmarks største åbne værksted for software og hardware folk. OSAA er en foreningen drevet af frivillige, hvor man som medlem har adgang til et netværk af ligesindede samt udstyr som båndsav, søjleboremaskine, CNC fræser, loddekolber, oscilloskoper, computere og mødelokale.
+OSAA er Danmarks største åbne værksted for software- og hardwarefolk. OSAA er en foreningen drevet af frivillige, hvor man som medlem har adgang til et netværk af ligesindede samt udstyr som båndsav, søjleboremaskine, CNC fræser, loddekolber, oscilloskoper, computere og mødelokale.
 
 Samtidig med den praktiske udøvelse af teknologi i den bredeste forstand afholder vi også månedlige foredragsaftener, som gerne bliver besøgt af mellem 40 og 50 tilhørerer, et eksempel på et program kan ses her: http://t3.osaa.dk
 
-Vi har 220 medlemmer, som på trods af de typisk arbejder med teknik til dagligt, ikke kan få nok i dagtimerne. Der er medlemmerne som laver alt fra at studere på HTX robot linjen og ingeniør studerende
+Vi har 220 medlemmer, som på trods af de typisk arbejder med teknik til dagligt, ikke kan få nok i dagtimerne. Der er medlemmerne som laver alt fra at studere på HTX-robotlinien og ingenørstuderende
 til ingeniører og teknikere af alverdens varianter fra mange teknologitunge virksomheder i omegnen.
 
 Ud over at lave teknologi for sjov samarbejder vi også med Incuba Science Park, så vi sender folk der vil lave virksomheder over til dem og de sender folk der mangler teknikere til deres virksomheder over
