@@ -10,7 +10,7 @@ til ingeniører, software udviklere og teknikere af alverdens varianter fra mang
 Ud over at lave teknologi for sjov samarbejder vi også med Incuba Science Park, så vi sender folk der vil lave virksomheder over til dem og de sender folk der mangler teknikere til deres virksomheder over
 til os.
 
-Der er meget mere information om os på vores hjemmeside: http://om.osaa.dk samt i den omtale der har været i pressen: http://omtale.osaa.dk
+Der er meget mere information om os på vores hjemmeside: http://om.osaa.dk samt i den omtale der har været af os i pressen: http://omtale.osaa.dk
 
 Projektet vi søger midler til er konstruktion af en 80W laser cutter, til brug for foreningens medlemmer til udskæring og gravering af dele til bla. robotter og kabinetter til elektronik.
 
