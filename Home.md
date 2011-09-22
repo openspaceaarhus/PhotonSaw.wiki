@@ -7,3 +7,4 @@ Rough timeline:
 1. Build [[Mechanics]]
 1. Build [[Electronics]].
 
+In parallel with the actual work we're also working on [[PayingForItAll]] though sponsorships.
