@@ -5,7 +5,7 @@ OSAA er Danmarks største åbne værksted for software- og hardwarefolk. OSAA er
 Samtidig med den praktiske udøvelse af teknologi i den bredeste forstand afholder vi også månedlige foredragsaftener, som gerne bliver besøgt af mellem 40 og 50 tilhørerer, et eksempel på et program kan ses her: http://t3.osaa.dk
 
 Vi har 220 medlemmer, som på trods af de typisk arbejder med teknik til dagligt, ikke kan få nok i dagtimerne. Der er medlemmerne som laver alt fra at studere på HTX-robotlinien og ingenørstuderende
-til ingeniører og teknikere af alverdens varianter fra mange teknologitunge virksomheder i omegnen.
+til ingeniører, software udviklere og teknikere af alverdens varianter fra mange teknologitunge virksomheder i omegnen.
 
 Ud over at lave teknologi for sjov samarbejder vi også med Incuba Science Park, så vi sender folk der vil lave virksomheder over til dem og de sender folk der mangler teknikere til deres virksomheder over
 til os.
@@ -18,7 +18,7 @@ Projektets budget er 15000 kr til materialer, al arbejdskraft bliver leveret gra
 
 Til gengæld for et sponsorat, gerne på en del af beløbet, vil vi:
 
-* Profilere virksomheden i forbindelse med projektet over for såvel vore egne medlemmer, som det bredere tekniske publikum, i praksis vil dokumentation, artikler, præsentationer og anden omtale nævne sponsorerne.
+* Profilere jer i forbindelse med projektet over for såvel vore egne medlemmer, som det bredere tekniske publikum, i praksis vil dokumentation, artikler, præsentationer og anden omtale nævne sponsorerne.
 * Gravere logo og navn på den færdige maskine, så alle fremtidige brugere kan se hvem der har gjort projektet muligt.
 * Tilbyde rundvisning i lokalerne og demonstration af den færdige maskine.
 * Nævne sponsoratet på vores sponsor side: http://osaa.dk/sponsorer/
