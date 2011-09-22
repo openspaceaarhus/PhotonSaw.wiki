@@ -10,13 +10,13 @@ til ingeniører og teknikere af alverdens varianter fra mange teknologitunge vir
 Ud over at lave teknologi for sjov samarbejder vi også med Incuba Science Park, så vi sender folk der vil lave virksomheder over til dem og de sender folk der mangler teknikere til deres virksomheder over
 til os.
 
-Der er meget mere information om os på vores hjemmeside her: http://om.osaa.dk samt i den omtale der har været i pressen: http://omtale.osaa.dk
+Der er meget mere information om os på vores hjemmeside: http://om.osaa.dk samt i den omtale der har været i pressen: http://omtale.osaa.dk
 
-Projektet jeg søger midler til er konstruktion af en 80W laser cutter, til brug for foreningens medlemmer til udskæring og gravering af dele til robotter og kabinetter til elektronik.
+Projektet vi søger midler til er konstruktion af en 80W laser cutter, til brug for foreningens medlemmer til udskæring og gravering af dele til robotter og kabinetter til elektronik.
 
-Budgettet på projektet er 15000 kr til materialer, al arbejdskraft bliver leveret gratis af medlemmerne.
+Projektets budget er 15000 kr til materialer, al arbejdskraft bliver leveret gratis af medlemmerne.
 
-Til gengæld for et sponsorat på en del af beløbet vil vi:
+Til gengæld for et sponsorat, gerne på en del af beløbet, vil vi:
 
 * Profilere virksomheden i forbindelse med projektet over for såvel vore egne medlemmer, som det bredere tekniske publikum, i praksis vil dokumentation, artikler, præsentationer og anden omtale nævne sponsorerne.
 * Gravere logo og navn på den færdige maskine, så alle fremtidige brugere kan se hvem der har gjort projektet muligt.
