@@ -2,7 +2,7 @@ Hej, jeg skriver fordi jeg søger sponsorer til et projekt under Open Space Aarh
  
 OSAA er Danmarks største åbne værksted for software og hardware folk. OSAA er en foreningen drevet af frivillige, hvor man som medlem har adgang til et netværk af ligesindede samt udstyr som båndsav, søjleboremaskine, CNC fræser, loddekolber, oscilloskoper, computere og mødelokale.
 
-Samtidig med den praktiske udøvelse af teknologi i den brede forstand afholder vi også månedlige foredragsaftener, som gerne bliver besøgt af mellem 40 og 50 tilhørerer, et eksempel på et program kan ses her: http://t3.osaa.dk
+Samtidig med den praktiske udøvelse af teknologi i den bredeste forstand afholder vi også månedlige foredragsaftener, som gerne bliver besøgt af mellem 40 og 50 tilhørerer, et eksempel på et program kan ses her: http://t3.osaa.dk
 
 Vi har 220 medlemmer, som på trods af de typisk arbejder med teknik til dagligt, ikke kan få nok i dagtimerne. Der er medlemmerne som laver alt fra at studere på HTX robot linjen og ingeniør studerende
 til ingeniører og teknikere af alverdens varianter fra mange teknologitunge virksomheder i omegnen.
@@ -12,7 +12,7 @@ til os.
 
 Der er meget mere information om os på vores hjemmeside: http://om.osaa.dk samt i den omtale der har været i pressen: http://omtale.osaa.dk
 
-Projektet vi søger midler til er konstruktion af en 80W laser cutter, til brug for foreningens medlemmer til udskæring og gravering af dele til robotter og kabinetter til elektronik.
+Projektet vi søger midler til er konstruktion af en 80W laser cutter, til brug for foreningens medlemmer til udskæring og gravering af dele til bla. robotter og kabinetter til elektronik.
 
 Projektets budget er 15000 kr til materialer, al arbejdskraft bliver leveret gratis af medlemmerne.
 
