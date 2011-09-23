@@ -4,6 +4,7 @@ http://www.buildlog.net/blog/2011/02/buildlog-net-2-x-laser/
 Some of the parts might even be relevant for our machine:
 http://www.buildlog.net/cnc_laser/store/2x_kits_and_parts.php
 
+
 ## Linear bearing alternatives
 
 The most expensive mechanical bit is the linear bearings, but there are two alternatives:
@@ -17,6 +18,10 @@ The buildlog.net parts don't quite fit the larger size of PS, but I bet it would
 I'm jealous of the US for having McMaster-Carr...
 
 V-Rails: http://www.klee.dk/catalog/product/vnr/055013000
+
+##### less V-rail + V-groove bearings + plain bearings
+
+A way to save some V-rails would be to drop the bottom rail for the double axis and simply use a couple of plain bearings riding on the bottom of alu profile to keep the v-bearings in contact, that would drop the cost of rails to a more manageable 1026 kr.
 
 
 #### Igus DryLin W rails with hybrid rails
@@ -45,7 +50,6 @@ PCB fibre glass is both very stiff and very light and it's easy to solder togeth
 When we get the metal-CNC (PCB mill) up and running we can cut these parts out of 4mm alu and get even more legit parts, best of all it all packs flat for shipping if we want to sell kits.
 
 The price would be around 70% of the pure igus solution and I'm pretty sure it will have lower weight and friction, higher stiffness and accuracy.
-
 
 ## Suppliers
 
