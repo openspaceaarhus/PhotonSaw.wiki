@@ -1,10 +1,25 @@
 This is a quick description of the PhotonSaw project and an index to the rest of the wiki.
 
-Rough timeline:
+The basic idea is to build a large 80W LASER cutter for OSAA and as a side-effect have some fun learning about mechanics, optics, stepper motors, g-code, postscript and lots of other interesting techniques.
+
+### Rough plan of attack
+
+These are the critical main parts of the project:
 
 1. Buy 80 Watt CO2 LASER and PSU and play around with it (ETA: 2/10).
 1. Buy [[Optics]]
-1. Build [[Mechanics]]
-1. Build [[Electronics]].
+1. Build [[Mechanics]] (X/Y/Z robot and enclosure)
+1. Build [[Electronics]] (PSUs, Stepper drivers).
+1. Code [[Software]] (g-code interpreter, postscript-to-gcode, access control, web server)
+1. Install at OSAA (plumb into power, network and exhaust)
 
 In parallel with the actual work we're also working on [[PayingForItAll]] though sponsorships.
+
+### Stretch goals
+
+Once the critical goals have been reached there are several enhancements that could be done if we get too much funding:
+
+1. Build and program an embedded Linux box to offer a web interface for management and printer server.
+1. Integrate gas fire suppression (CO2 tank + release valve)
+1. Nitrogen generator for assist air and fire suppression.
+1. Rotating jig for engraving or cutting round objects.
