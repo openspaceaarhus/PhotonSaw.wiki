@@ -32,6 +32,21 @@ The only problem with this system is that I'm a bit nervous about the tolerances
 
 Perhaps we could make some nylon or POM wheels for riding on 10mm rails and create our own bearing system to get the best of both worlds (compact, light, nice rails and high accuracy).
 
+#### Igus Drylin W rails with PCB wagons and standard ball-bearings
+
+Use the same rails as above, but build the wagons out of (CNC cut) PCB material 1.5 mm copper clad, that holds 90 degree ball bearings such as these:
+
+http://www.ebay.com/itm/NMB-5mm-X-11mm-X-4-MM-Stainless-Steel-Ball-Bearings-18-/150665061791?pt=Radio_Control_Parts_Accessories&hash=item231456659f
+
+The wagons need 2x2 bearings on top and an adjustable part with 2x2 bearings on the bottom.
+
+PCB fibre glass is both very stiff and very light and it's easy to solder together at 90 angles, with proper design it should be possible to cut it out accurately on the small table saw with the diamond blade and get a very strong part. 
+
+When we get the metal-CNC (PCB mill) up and running we can cut these parts out of 4mm alu and get even more legit parts, best of all it all packs flat for shipping if we want to sell kits.
+
+The price would be around 70% of the pure igus solution and I'm pretty sure it will have lower weight and friction, higher stiffness and accuracy.
+
+
 ## Suppliers
 
 ### Maytec
