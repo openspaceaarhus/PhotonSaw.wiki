@@ -7,7 +7,8 @@ http://www.buildlog.net/cnc_laser/store/2x_kits_and_parts.php
 
 ## Linear bearing alternatives
 
-The most expensive mechanical bit is the linear bearings, but there are two alternatives:
+The most expensive mechanical bit is the linear bearings, these are the alternatives:
+
 
 #### Rollon compact rails
 
