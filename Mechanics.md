@@ -9,6 +9,22 @@ http://www.buildlog.net/cnc_laser/store/2x_kits_and_parts.php
 
 The most expensive mechanical bit is the linear bearings, but there are two alternatives:
 
+#### Rollon compact rails
+
+These look interesting: http://www.rollco.dk/p11.asp
+
+Like all other machine parts in .dk they will probably be outrageously expensive, but I'm looking into getting a price.
+
+The long axis will get a T rail opposite a U rail, the short axis will get only one T rail:
+
+* TLC28-720  (720 mm TLC28)
+* TLC28-1200 (1200 mm TLC28)
+* ULC28-1200 (1200 mm ULC28)
+* CSW28-80-2Z-T (3 bearing T-slider)
+* CSW28-80-2Z-T (3 bearing T-slider)
+* CSW28-80-2Z-U (3 bearing U-slider)
+
+
 #### V-rail + V-groove bearings
 
 The V-rail is available from Klee at 1500 + moms + shipping, they only have crazyexpensive bearings (318 kr/each we need 9), but buildlog.net has cheap bearings and mounting plates at 410 kr and a second package containing v-rails for 700.
@@ -21,7 +37,7 @@ V-Rails: http://www.klee.dk/catalog/product/vnr/055013000
 
 ##### less V-rail + V-groove bearings + plain bearings
 
-A way to save some V-rails would be to drop the bottom rail for the double axis and simply use a couple of plain bearings riding on the bottom of alu profile to keep the v-bearings in contact, that would drop the cost of rails to a more manageable 1026 kr.
+A way to save some V-rails would be to drop the rails for one side of the double axis and simply use a couple of plain bearings riding on the opposite alu profile, that would drop the cost of rails to a more manageable 1026 kr and remove any alignment problems between the two long axis rails.
 
 
 #### Igus DryLin W rails with hybrid rails
