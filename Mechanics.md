@@ -1,13 +1,29 @@
-The buildlog.net 2.x laser seems like a good source of inspiration, even though it's a bit on the small side:
+The buildlog.net 2.x laser (aka. bln2) seems like a good source of inspiration, even though it's a bit on the small side:
 http://www.buildlog.net/blog/2011/02/buildlog-net-2-x-laser/
 
 Some of the parts might even be relevant for our machine:
 http://www.buildlog.net/cnc_laser/store/2x_kits_and_parts.php
 
-I've spent a lot of time looking at [[Linear Bearing Alternatives]], the winner seems to be to use V-rails, just like the buildlog.net 2.x laser, but to save a bit of money and make construction easier I'll use plain bearings and no rails at one side of the y-axis.
+Specs:
+
+* Width: 1800 mm: The chassis must be 1800 mm wide to accommodate the laser tube, but it can't be any wider or it will not fit in the CNC room.
+* Depth: 800 mm: The door to the CNC room is 800 mm, so the machine cannot be any wider than this.
+
+The chassis of the machine will be built out of 30x30 mm MayTec aluminum profiles and it will look a lot like the bln2.
+
+I've spent a lot of time looking at [[Linear Bearing Alternatives]], the winner seems to be to use V-rails, just like the bln2, but to save a bit of money and make construction easier I'll use plain bearings and no rails at one side of the y-axis.
+
+To further optimize the depth utilization and to protect the tube, it might be a good idea to stack the tube on top of the chassis, in a separate compartment, with an acrylic front, that will also give a safe place to put a current meter (behind the acrylic to ensure that a faulty shunt resistor doesn't expose the user to 35000 Volt).
 
 
-## Linear bearing alternatives
+## Airflow and compartments
+
+To keep the laser and the electronics protected from fumes and fires I'd like to keep separate the cutting compartment from the electronics compartment and keep a higher pressure in the electronics and laser compartment than the room and the cutting compartment.
+
+The air enters the electronics compartment via a filter and a 120mm fan, from there it flows into the laser compartment and out into the cutting compartment via the small hole the photons use, that should ensure that the small fan will always be able to keep a higher pressure, even when the exhaust fan is running.
+
+To keep the machine clean (it sits in the dirty room), the fan will probably get a separate PSU with no off switch.
+
 
 ## Suppliers
 
@@ -22,19 +38,10 @@ http://www.maytec.org/_neue_daten/sites/download/preislisten/files/2009/PL-1-200
 Igus has some cable chains that look like they might do the job:
 http://www.igus.dk/wpck/default.aspx?pagename=overview_EasyChain
 
-Igus also has some nice looking linear bearings, (w-doule rail + WJRM hybrid bearings) which might be a good alternative:
-http://www.igus.dk/wpck/default.aspx?pagenr=3596&C=US&L=en
-
 ### Klee
 Klee, has all sorts of nice looking V-groove bearings and guides, toothed belts and related hardware:
 http://www.klee.dk/catalog/group/nodeid/hepcosimpl
 
-Specifically the V-rails look like we could use them and they are not very expensive:
-http://www.klee.dk/catalog/product/vnr/055011000
-
-For some reason Klees V-groove bearings are around 10 times as expensive as comparable bearings from the buildlog.net 2.x kit store, so we will certainly not be buying any of those.
-
 ### buildlog.net/cnc_laser
 
 With the crazy high prices of legitimate linear bearings the kits page on buildlog.net is starting to look very attractive, using those parts would mean using a NMEA17 motor for the x-axis, but we have plenty of those, so that's ok: http://www.buildlog.net/cnc_laser/store/2x_kits_and_parts.php
-
