@@ -18,7 +18,7 @@ To further optimize the depth utilization and to protect the tube, it might be a
 
 ## Airflow and compartments
 
-To keep the laser and the electronics protected from fumes and fires I'd like to keep separate the cutting compartment from the electronics compartment and keep a higher pressure in the electronics and laser compartment than the room and the cutting compartment.
+To keep the laser and the electronics protected from fumes and fires I'd like to keep the cutting compartment separate from the electronics compartment and keep a higher pressure in the electronics and laser compartment than the room and the cutting compartment.
 
 The air enters the electronics compartment via a filter and a 120mm fan, from there it flows into the laser compartment and out into the cutting compartment via the small hole the photons use, that should ensure that the small fan will always be able to keep a higher pressure, even when the exhaust fan is running.
 
