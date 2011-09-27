@@ -12,7 +12,7 @@ til os.
 
 Der er meget mere information om os på vores hjemmeside: http://om.osaa.dk samt i den omtale der har været af os i pressen: http://omtale.osaa.dk
 
-Projektet vi søger midler til er konstruktion af en 80W laser cutter, til brug for foreningens medlemmer til udskæring og gravering af dele til bla. robotter og kabinetter til elektronik.
+Projektet vi søger midler til er konstruktion af en 80W laser cutter, til brug for foreningens medlemmer til udskæring og gravering af dele til bla. robotter og kabinetter til elektronik. Projektet vil blive udført som et Open Source projekt og blive åbent dokumenteret så andre kan bygge på vore erfaringer og arbejde videre derfra.
 
 Projektets budget er 15000 kr til materialer, al arbejdskraft bliver leveret gratis af medlemmerne.
 
