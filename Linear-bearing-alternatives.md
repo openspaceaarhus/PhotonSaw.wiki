@@ -1,6 +1,9 @@
-
 The most expensive mechanical bit is the linear bearings, these are the alternatives:
 
+#### Bart Drings MakerSlide
+
+This looks *so* awesome I'm tempted to wait for him to get ready to ship:
+http://www.kickstarter.com/projects/93832939/makerslide-open-source-linear-bearing-system
 
 #### Rollon compact rails
 
