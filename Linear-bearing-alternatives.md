@@ -5,6 +5,18 @@ The most expensive mechanical bit is the linear bearings, these are the alternat
 This looks *so* awesome I'm tempted to wait for him to get ready to ship:
 http://www.kickstarter.com/projects/93832939/makerslide-open-source-linear-bearing-system
 
+#### Angle-profile + V-bearings
+
+This looks both cheap and available:
+http://www.youtube.com/watch?v=nTQd-TIkAeE
+
+The profiles are available via Sanistaal:
+https://ehandel.sanistaal.dk/prod/webapp?WSYD_EVENT=SA5fnF&WSYD_SID=22739576&WSYD_SIGN=5E6B2BBD4DE584D5DAD7E82A74EED3C8&SAuwA=4101
+
+V-bearings are available at 7 USD apiece from Bart, once he starts taking orders again.
+
+It might not be the nicest looking or the most compact, but it would be a good temporary solution until Bart starts shipping MakerSlide profiles.
+
 #### Rollon compact rails
 
 These look interesting: http://www.rollco.dk/p11.asp
