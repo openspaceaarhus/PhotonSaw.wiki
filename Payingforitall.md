@@ -4,8 +4,7 @@ OSAA er Danmarks største åbne værksted for software- og hardwarefolk. OSAA er
 
 Samtidig med den praktiske udøvelse af teknologi i den bredeste forstand afholder vi også månedlige foredragsaftener, som gerne bliver besøgt af mellem 40 og 50 tilhørerer, et eksempel på et program kan ses her: http://t3.osaa.dk
 
-Vi har 220 medlemmer, som på trods af de typisk arbejder med teknik til dagligt, ikke kan få nok i dagtimerne. Der er medlemmerne som laver alt fra at studere på HTX-robotlinien og ingenørstuderende
-til ingeniører, software udviklere og teknikere af alverdens varianter fra mange teknologitunge virksomheder i omegnen.
+Vi har 220 medlemmer, som på trods af de typisk arbejder med teknik til hverdag, ikke kan få nok i dagtimerne. Der er medlemmer som laver alt fra at studere på HTX-robotlinien, datalogistuderende og ingenørstuderende til IT driftsfolk, ingeniører, software udviklere og teknikere af alverdens varianter fra mange teknologitunge virksomheder i omegnen.
 
 Ud over at lave teknologi for sjov samarbejder vi også med Incuba Science Park, så vi sender folk der vil lave virksomheder over til dem og de sender folk der mangler teknikere til deres virksomheder over
 til os.
