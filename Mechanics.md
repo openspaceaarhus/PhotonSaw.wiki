@@ -14,8 +14,6 @@ Specs:
 
 The chassis of the machine will be built out of either 30x30 or 20x20 mm MayTec aluminum profiles and it will look a lot like the bln2.
 
-I've spent a lot of time looking at [[Linear Bearing Alternatives]], the winner seems to be to use V-rails, just like the bln2, but to save a bit of money and make construction easier I'll use plain bearings and no rails at one side of the y-axis.
-
 To further optimize the depth utilization and to protect the tube, it might be a good idea to stack the tube on top of the chassis, in a separate compartment, with an acrylic front, that will also give a safe place to put a current meter (behind the acrylic to ensure that a faulty shunt resistor doesn't expose the user to 35000 Volt).
 
 
