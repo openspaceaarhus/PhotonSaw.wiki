@@ -1,15 +1,18 @@
 The buildlog.net 2.x laser (aka. bln2) seems like a good source of inspiration, even though it's a bit on the small side:
 http://www.buildlog.net/blog/2011/02/buildlog-net-2-x-laser/
 
-Some of the parts might even be relevant for our machine:
-http://www.buildlog.net/cnc_laser/store/2x_kits_and_parts.php
+The guy (bdring) who made the bln2 laser and runs buildlog.net has made a linear slide profile called MakerSlide and it looks awesome, I want it, bad.
+
+The [MakerSlide store](http://store.makerslide.com/index.php?main_page=index&cPath=6) has just about all the special mechanical parts we need at fair prices, so unless the shipping costs are unreasonable, it looks like that's our main source of parts.
+
+The only trick is that bdring [will not be taking orders until 22/10 at the earliest](http://www.buildlog.net/forum/viewtopic.php?f=30&t=804#p6037) so we have to figure out something to occupy us util then.
 
 Specs:
 
 * Width: 1800 mm: The chassis must be 1800 mm wide to accommodate the laser tube, but it can't be any wider or it will not fit in the CNC room.
 * Depth: 800 mm: The door to the CNC room is 800 mm, so the machine cannot be any wider than this.
 
-The chassis of the machine will be built out of 30x30 mm MayTec aluminum profiles and it will look a lot like the bln2.
+The chassis of the machine will be built out of either 30x30 or 20x20 mm MayTec aluminum profiles and it will look a lot like the bln2.
 
 I've spent a lot of time looking at [[Linear Bearing Alternatives]], the winner seems to be to use V-rails, just like the bln2, but to save a bit of money and make construction easier I'll use plain bearings and no rails at one side of the y-axis.
 
