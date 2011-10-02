@@ -23,3 +23,8 @@ Once the critical goals have been reached there are several enhancements that co
 1. Integrate gas fire suppression (CO2 tank + release valve)
 1. Nitrogen generator for assist air and fire suppression.
 1. Rotating jig for engraving or cutting round objects.
+
+### Bookkeeping
+[[Sponsors]] [[ExpencesSoFar]]
+
+
