@@ -7,6 +7,8 @@ The [MakerSlide store](http://store.makerslide.com/index.php?main_page=index&cPa
 
 The only trick is that bdring [will not be taking orders until 22/10 at the earliest](http://www.buildlog.net/forum/viewtopic.php?f=30&t=804#p6037) so we have to figure out something to occupy us util then.
 
+A solution to the lack of MakerSlide profile might be to go the old route of using steel-rails, the price of unhardened steel isn't too bad (144 DKK a meter) so that would do nicely and at 720 DKK in total including moms, it would probably be hard to beat the shipping on MS.
+
 Specs:
 
 * Width: 1800 mm: The chassis must be 1800 mm wide to accommodate the laser tube, but it can't be any wider or it will not fit in the CNC room.
