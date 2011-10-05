@@ -67,7 +67,7 @@ The second alternative is to use angle connections (1.46.204.1720.1HH) which cos
 <table>
 <tr><th>Profile</th><th>MayTec code</th><th>Formula</th><th>Meters</th><th>6m profiles</th><th>Price (EUR/6m)</th><th>Price (EUR)</th></tr>
 <tr><td>30x30 mm 4F,LP</td><td>1.11.030030.43LP.60</td><td>12*W + 4*H + 10*D + 4l</td><td>32.5 m</td><td>6</td><td>49.5</td><td>297</td></tr>
-<tr><td>30x60 mm 6F,LP</td><td>1.11.030060.64LP.60</td><td>2*W + 2*D</td><td>5.5 m</td><td>1</td></tr><td>92.60</td><td>92.60</td></tr>
+<tr><td>30x60 mm 6F,LP</td><td>1.11.030060.64LP.60</td><td>2*W + 2*D</td><td>5.5 m</td><td>1</td><td>92.60</td><td>92.60</td></tr>
 <tr><td>Screws for connections</td><td>1.21.VSFM14</td><td></td><td></td><td>76</td><td>79.2</td><td>79.2</td></tr>
 <tr><td colspan="6">Total (EUR)</td><td>462</td></tr>
 </table>
