@@ -2,6 +2,7 @@
 <tr><th>Part</th><th>Price</th></tr>
 <tr><td>LASER tube, PSU, spare optics</td><td>4000</td></tr>
 <tr><td>Transport of LASER (Flemmings car)</td><td>1050</td></tr>
+<tr><td>High voltage wire</td><td>145</td></tr>
 <tr><td>Silicone tubing</td><td>315</td></tr>
 <tr><td>Water cooling fittings</td><td>125</td></tr>
 </table>
