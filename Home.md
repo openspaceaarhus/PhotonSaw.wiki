@@ -25,6 +25,6 @@ Once the critical goals have been reached there are several enhancements that co
 1. Rotating jig for engraving or cutting round objects.
 
 ### Bookkeeping
-[[Sponsors]] [[ExpencesSoFar]]
+[[Sponsors]] [[ExpensesSoFar]]
 
 
