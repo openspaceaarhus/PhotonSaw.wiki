@@ -5,4 +5,5 @@
 <tr><td>High voltage wire</td><td>145</td></tr>
 <tr><td>Silicone tubing</td><td>315</td></tr>
 <tr><td>Water cooling fittings</td><td>125</td></tr>
+<tr><td>Flow sensor</td><td>200</td></tr>
 </table>
