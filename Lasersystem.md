@@ -7,12 +7,12 @@ Ground connector and water outlet is at the output end.
 
 Pinout:
 
-1 Enable - Active low - Internal Pull down
-1 Enable - Active low - Internal pull up
-1 Enable - Active low - Internal pull up
-1 GND
-1 Modulation (0 V = min, +5 V = max)
-1 +5 V out
+1. Enable - Active low - Internal Pull down
+1. Enable - Active low - Internal pull up
+1. Enable - Active low - Internal pull up
+1. GND
+1. Modulation (0 V = min, +5 V = max)
+1. +5 V out
 
 ##Cooling##
 
