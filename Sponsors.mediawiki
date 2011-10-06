@@ -3,8 +3,8 @@ These are the sponsors, sorted by amount, then by date.
 <table>
 <tr><th>Sponsor</th><th>Amount</th><th>Paid</th></tr>
 <tr><td>IHA</td><td>4000</td><td>No</td></tr>
-<tr><td>Christian Perti</td><td>2000</td><td>Yes</td></tr>
 <tr><td>Flemming Frandsen</td><td>2190</td><td>Yes</td></tr>
+<tr><td>Christian Perti</td><td>2000</td><td>Yes</td></tr>
 <tr><td>Asbjørn Tølbøl Brask</td><td>500</td><td>Yes</td></tr>
 <tr><td>Kasper Jensen</td><td>500</td><td>Yes</td></tr>
 <tr><td>Rune B. Broberg</td><td>500</td><td>Yes</td></tr>
