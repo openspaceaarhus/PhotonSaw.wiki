@@ -83,6 +83,8 @@ The second alternative is to use angle connections (1.46.204.1720.1HH) which cos
 <tr><td>30mm</td><td>Angle</td><td>390</td><td>202</td><td>592</td></tr>
 </table>
 
+Other than the raw chassis we also need some threaded plate to be able to mount stuff to it, we'll use MayTec 1.31.HM5 which is an M5 threaded plate with a spring for holding it in place.
+
 ## Suppliers
 
 ### Maytec
