@@ -22,12 +22,12 @@ Runs the gcode in real time, possibly grbl because it runs on an AVR and I quite
 Allegro A4988 based drivers, probably fed at 24V, perhaps delivered as Pololu [Pololu 1182](http://www.pololu.com/catalog/product/1182) modules, because that way I can try out the modules with Brix' drivers.
 
 
-## Safety watchdog
+## Auxiliary MCU: Safety watchdog
 
 The machine will need an interlock tied into the lid and e-stop, but some things are harder to detect via a simple switch, those are the things the watchdog monitors:
 
-* Stepper clock to yank interlock if all steppers stop (g-code crash)
-* End stops if the laser is on and we hit an end stop then the g-code has malfunctioned.
+* Stepper clock to yank interlock if all steppers stop and the laser is firing (g-code crash)
+* If the laser is on and we hit an end stop then the g-code has malfunctioned.
 * Cooling water flow, stop if it's too low.
 * Cooling water temperature, stop if too high.
 * Exhaust air flow, stop if too low.
