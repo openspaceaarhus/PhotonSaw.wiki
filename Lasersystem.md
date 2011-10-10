@@ -34,5 +34,8 @@ Constants:
 
 Power can easily be calculated as a function of water flow and temperature difference:
 P = m*T*C
-P = 67 g/s * 10 K * 4.185 J/(g*T)
 
+Let's say we measure 3 degrees of temperature drop over the radiator, at the minimum 4 liter / minute
+P = (4000/60) g/s * 3 K * 4.185 J/(g*T) = 837 Watt
+
+As the power transferred from water to air by the radiator is a function of the temperature difference between the water and the air, higher water flow will increase the power transfer in addition to lowering the temperature gradient over the tube.
