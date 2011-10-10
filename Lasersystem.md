@@ -23,3 +23,16 @@ If left unconnected input 1 will be active, 2 and 3 will be inactive.
 
 The laser tube will need water cooling, so for testing and later use I've added some nice silicone tubing and some fittings that allow us to use the pumps and radiators donated by Rune.
 
+###Cooling calculation###
+
+Constants:
+
+* Waste heat (P): 800 Watt (aka 800 Joule / second)
+* Temperature drop over radiator (T): 10 K
+* Water flow (m): 4 kg / minute (67 g/s)
+* Specific heat of water (C): 4.185 J/(g*T)
+
+Power can easily be calculated as a function of water flow and temperature difference:
+P = m*T*C
+P = 67 g/s * 10 K * 4.185 J/(g*T)
+
