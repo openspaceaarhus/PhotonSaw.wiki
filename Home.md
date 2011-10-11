@@ -15,6 +15,8 @@ These are the critical main parts of the project:
 
 In parallel with the actual work we're also working on [[PayingForItAll]] though sponsorships.
 
+In between the actual work we also [[PlayAroundWithIt]]
+
 ### Stretch goals
 
 Once the critical goals have been reached there are several enhancements that could be done if we get too much funding:
