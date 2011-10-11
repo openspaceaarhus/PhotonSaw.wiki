@@ -11,6 +11,8 @@ These are the sponsors, sorted by amount, then by date.
 <tr><td>Knud Jørgensen</td><td>500</td><td>Yes</td></tr>
 <tr><td>Duo-Design</td><td>500</td><td>Yes</td></tr>
 <tr><td>Duo-Design</td><td>500</td><td>No</td></tr>
+<tr><td>Torben Lund Jensen</td><td>500</td><td>Yes</td></tr>
+<tr><td>Kristian Møller Bodeholt</td><td>200</td><td>Yes</td></tr>
 </table>
 
 	
