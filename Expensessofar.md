@@ -1,4 +1,5 @@
-#Laser system#
+
+##Laser system##
 Tube, PSU, cooling.
 
 <table>
@@ -14,3 +15,13 @@ Tube, PSU, cooling.
 </table>
 
 Laser system cost: 6567,-
+
+##Optics##
+
+Mirrors, Lens, Head.
+
+<table>
+<tr><th>Part</th><th>Price</th></tr>
+</table>
+
+
