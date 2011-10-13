@@ -3,7 +3,7 @@ These are the sponsors, sorted by amount, then by date.
 <table>
 <tr><th>Sponsor</th><th>Amount</th><th>Paid</th></tr>
 <tr><td>IHA</td><td>4000</td><td>Yes</td></tr>
-<tr><td>Flemming Frandsen</td><td>2190</td><td>Yes</td></tr>
+<tr><td>Flemming Frandsen</td><td>2567</td><td>Yes</td></tr>
 <tr><td>Christian Perti</td><td>2000</td><td>Yes</td></tr>
 <tr><td>Asbjørn Tølbøl Brask</td><td>500</td><td>Yes</td></tr>
 <tr><td>Kasper Jensen</td><td>500</td><td>Yes</td></tr>
@@ -15,6 +15,7 @@ These are the sponsors, sorted by amount, then by date.
 <tr><td>Kristian Møller Bodeholt</td><td>200</td><td>Yes</td></tr>
 </table>
 
-The target for sponsorships is to find 15000 externally, so far we have 4000, the rest (7390 kr) comes from internal sponsors.
+##Targets##
+The target for sponsorships is to find 15000 externally, so far we have 4000, the rest comes from internal sponsors.
 
-Total sum sponsored: 11390,-
+Total sum sponsored: 11767,-
