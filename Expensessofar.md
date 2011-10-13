@@ -1,4 +1,3 @@
-
 ##Laser system##
 Tube, PSU, cooling.
 
@@ -16,12 +15,25 @@ Tube, PSU, cooling.
 
 Laser system cost: 6567,-
 
+
 ##Optics##
 
 Mirrors, Lens, Head.
 
+We're using this kit:
+http://www.ebay.com/itm/NEW-CO2-Laser-Head-Mirror-and-Lens-Integrative-Mount-/110724325178?pt=LH_DefaultDomain_0&hash=item19c7af1f3a
+
+To move the tube up and out of the way and gain a few cm extra depth for the working table, we'll also need an extra mirror and mirror holder.
+
 <table>
 <tr><th>Part</th><th>Price</th></tr>
+<tr><td>Budget: Optics kit</td><td>1300</td></tr>
+<tr><td>Budget: Extra mirror</td><td>300</td></tr>
 </table>
 
+##Chassis+Mechanics##
 
+<table>
+<tr><th>Part</th><th>Price</th></tr>
+<tr><td></td><td></td></tr>
+</table>
