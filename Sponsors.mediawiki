@@ -15,4 +15,6 @@ These are the sponsors, sorted by amount, then by date.
 <tr><td>Kristian Møller Bodeholt</td><td>200</td><td>Yes</td></tr>
 </table>
 
-	
+The target for sponsorships is to find 15000 externally, so far we have 4000, the rest (7390 kr) comes from internal sponsors.
+
+Total sum sponsored: 11390,-
