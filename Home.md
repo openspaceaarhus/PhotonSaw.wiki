@@ -21,6 +21,7 @@ In between the actual work we also [[PlayAroundWithIt]]
 
 Once the critical goals have been reached there are several enhancements that could be done if we get too much funding:
 
+1. Build a proper cutting table with a [honeycomb surface](http://www.easycomposites.co.uk/Category/Core-Materials/Aluminium-Honeycomb.aspx).
 1. Build and program an embedded Linux box to offer a web interface for management and printer server.
 1. Integrate gas fire suppression (CO2 tank + release valve)
 1. Nitrogen generator for assist air and fire suppression.
