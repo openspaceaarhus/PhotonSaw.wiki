@@ -18,4 +18,4 @@ These are the sponsors, sorted by amount, then by date.
 ##Targets##
 The target for sponsorships is to find 15000 externally, so far we have 4000, the rest comes from internal sponsors.
 
-Total sum sponsored: 11767,-
+Total sum sponsored: 12267,-
