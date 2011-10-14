@@ -50,6 +50,7 @@ At 3.5 liter / minute we go from 25 to 30 degrees water temperature in about 4 m
 ##Progress##
 
 * [First demo run](https://plus.google.com/105359218037313894224/posts)
+* [Testing on meat](https://plus.google.com/105359218037313894224/posts/A9yYniAoEpX)
 * [General tomfoolery](https://plus.google.com/105359218037313894224/posts/RutLifWahmz)
 * [Bigger pump for closed cooling](https://plus.google.com/105359218037313894224/posts/WFgYBEUwebb)
 * [Improved cooling](https://plus.google.com/105359218037313894224/posts/2ESnjjPbmof)
