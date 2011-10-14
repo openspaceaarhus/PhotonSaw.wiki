@@ -13,9 +13,6 @@ These are the critical main parts of the project:
 1. Code [[Software]] (g-code interpreter, postscript-to-gcode, access control, web server)
 1. Install at OSAA (plumb into power, network and exhaust)
 
-In parallel with the actual work we're also working on [[PayingForItAll]] though sponsorships.
-
-In between the actual work we also [[PlayAroundWithIt]]
 
 ### Stretch goals
 
@@ -28,6 +25,7 @@ Once the critical goals have been reached there are several enhancements that co
 1. Rotating jig for engraving or cutting round objects.
 
 ### Bookkeeping
-[[Sponsors]] [[ExpensesSoFar]]
 
-
+* In parallel with the actual work we're also working on [[PayingForItAll]] though sponsorships.
+* [[Sponsors]]
+* [[ExpensesSoFar]]
