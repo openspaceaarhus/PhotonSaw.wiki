@@ -46,3 +46,10 @@ As the power transferred from water to air by the radiator is a function of the 
 The new pump only provides 3.5 liter/minute flow, but we have some very long 7mm ID tubes so we might be able to get some more flow by using larger tubes for most of the system.
 
 At 3.5 liter / minute we go from 25 to 30 degrees water temperature in about 4 minutes of 100% load, it takes about the same time to cool down again, so we think we have about half the cooling capacity we need.
+
+##Progress##
+[First demo run](https://plus.google.com/105359218037313894224/posts)
+[General tomfoolery](https://plus.google.com/105359218037313894224/posts/RutLifWahmz)
+[Bigger pump for closed cooling](https://plus.google.com/105359218037313894224/posts/WFgYBEUwebb)
+[Improved cooling](https://plus.google.com/105359218037313894224/posts/2ESnjjPbmof)
+
