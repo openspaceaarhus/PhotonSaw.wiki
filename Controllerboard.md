@@ -19,6 +19,8 @@ The board will be based on ATmega324, even though the ATmega324 would be adequat
 ### Real time MCU: gcode interpreter
 Runs the gcode in real time, possibly grbl because it runs on an AVR and I quite like that, but it could also be the interpreter from [LAOS](http://www.laoslaser.org/).
 
+I've started hacking on [my own copy of grbl](https://github.com/openspaceaarhus/grbl) to see if I can adapt it to our use.
+
 
 ### Motor drivers
 Probably Allegro A4988 based drivers, fed at 24V, perhaps delivered as Pololu [Pololu 1182](http://www.pololu.com/catalog/product/1182) modules, because that way I can try out the modules with Brix' drivers.
