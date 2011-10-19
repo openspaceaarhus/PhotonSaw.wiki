@@ -15,6 +15,9 @@ Improvements I want over LAOS: Remapping of greyscale to intensity in the server
 
 
 ## Controller board
+
+The controller board which houses the g-code interpreter and the stepper motor drivers has its own page here: [ControllerBoard]
+
 I'm considering making a custom board with the G-code interpreter and the stepper drivers in a form factor that makes it easy to fit a CPU cooling profile, because I trust that much more than small FET-heatsinks glued to the tops of ICs.
 
 The board will need connections for:
@@ -29,6 +32,10 @@ The board will need connections for:
 
 This board would house the stepper drivers as well as the gcode interpreter, it would be enough to run the entire machine, but without any extra monitoring.
 
+The board will be based on ATmega324, even though the ATmega324 would be adequate, because:
+
+* It's cheaper than the '328 and it's in stock locally.
+* It has a bigger brother with the same footprint and 4 KB RAM.
 
 ## Real time MCU: gcode interpreter
 Runs the gcode in real time, possibly grbl because it runs on an AVR and I quite like that, but it could also be the interpreter from [LAOS](http://www.laoslaser.org/).
