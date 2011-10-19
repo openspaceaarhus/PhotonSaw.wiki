@@ -16,7 +16,7 @@ Improvements I want over LAOS: Remapping of greyscale to intensity in the server
 
 ## Controller board
 
-The controller board which houses the g-code interpreter and the stepper motor drivers has its own page here: [ControllerBoard]
+The controller board which houses the g-code interpreter and the stepper motor drivers has its own page here: [[ControllerBoard]]
 
 I'm considering making a custom board with the G-code interpreter and the stepper drivers in a form factor that makes it easy to fit a CPU cooling profile, because I trust that much more than small FET-heatsinks glued to the tops of ICs.
 
