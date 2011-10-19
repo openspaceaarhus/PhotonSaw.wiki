@@ -2,6 +2,7 @@
 
 The g-code interpreter runs on an embedded MCU, either an ARM (LAOS) or an AVR (GRBL), and takes care of  the realtime work of controlling motors and the laser.
 
+I've started cleaning up and [hacking on grbl](https://github.com/openspaceaarhus/grbl) in a local fork.
 
 ## Watchdog
 
