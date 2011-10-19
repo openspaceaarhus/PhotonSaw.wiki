@@ -33,6 +33,6 @@ To be able to engrave we need to store at least one bit for every pixel in a lin
 
 We should at least be able to 22.5 um/pixel resolution, that translates to 4444 pixels per 10 cm or 53333 pixels for the entire 120 cm of X-axis length, even if the individual pixels can't be resolved, the extra resolution can be yield some gray-scaling.
 
-Getting an MCU with 50 Kb of RAM is not going to be easy, but (Microchips 23K256 serial RAM IC)[http://dk.mouser.com/ProductDetail/Microchip-Technology/23K256-I-SN/?qs=sGAEpiMZZMt9mBA6nIyysIlJBOInT2fO9lIrmfLm6uE%3d] should be able to store any rasterline and have plenty of room left for a large serial buffer.
+Getting an MCU with 50 Kb of RAM is not going to be easy, but [Microchips 23K256 serial RAM IC](http://dk.mouser.com/ProductDetail/Microchip-Technology/23K256-I-SN/) should be able to store any rasterline and have plenty of room left for a large serial buffer.
 
   
