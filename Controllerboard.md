@@ -12,7 +12,7 @@ The board will need connections for:
 
 This board would house the stepper drivers as well as the gcode interpreter, it would be enough to run the entire machine, but without any extra monitoring.
 
-The board will be based on ATmega324, even though the ATmega324 would be adequate, because it's cheaper than the '328 and it's in stock locally.
+The board will be based on ATmega328, I've already ordered 10 from Mouser along with the stepper drivers.
 
 
 
@@ -23,9 +23,8 @@ I've started hacking on [my own copy of grbl](https://github.com/openspaceaarhus
 
 
 ### Motor drivers
-Probably Allegro A4988 based drivers, fed at 24V, perhaps delivered as Pololu [Pololu 1182](http://www.pololu.com/catalog/product/1182) modules, because that way I can try out the modules with Brix' drivers.
+The driver IC is [TIs drv8811](http://www.ti.com/product/drv8811) which does 2.5 A per coil and is much easier to solder than the Allegro chips, I've ordered 8.
 
-The driver could also be [TIs drv8811](http://www.ti.com/product/drv8811) which does 2.5 A per coil and is much easier to solder.
 
 ### Engraving enhancement for grbl
 
