@@ -32,7 +32,7 @@ Engraving will be done by implementing a new g-code which will take an array of 
 
 To be able to engrave we need to store at least one bit for every pixel in a line of he raster.
 
-We should at be able to 22.5 um/pixel resolution (200 step/rev, 18 tooth pulley, 2mm tooth pitch, 1/8 steps), that translates to 4444 pixels per 10 cm or 53333 pixels for the entire 120 cm of X-axis length, even if the individual pixels can't be resolved, the extra resolution can be yield some gray-scaling.
+We should at be able to do 22.5 um/pixel resolution (200 step/rev, 18 tooth pulley, 2mm tooth pitch, 1/8 steps), that translates to 4444 pixels per 10 cm or 53333 pixels for the entire 120 cm of X-axis length, even if the individual pixels can't be resolved, the extra resolution can be yield some gray-scaling.
 
 Getting an MCU with 50 Kb of RAM is not going to be easy, but [Microchips 23K256 serial RAM IC](http://dk.mouser.com/ProductDetail/Microchip-Technology/23K256-I-SN/) should be able to store any rasterline and have plenty of room left for a large serial buffer.
 
