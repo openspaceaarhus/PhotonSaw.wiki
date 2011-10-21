@@ -36,4 +36,8 @@ We should at be able to do 22.5 um/pixel resolution (200 step/rev, 18 tooth pull
 
 Getting an MCU with 50 Kb of RAM is not going to be easy, but [Microchips 23K256 serial RAM IC](http://dk.mouser.com/ProductDetail/Microchip-Technology/23K256-I-SN/) should be able to store any rasterline and have plenty of room left for a large serial buffer.
 
-  
+
+### Stuff I forgot to buy at Mouser
+* [0.25 Ohm / 1 Watt current sense resistors, need 16](http://dk.mouser.com/ProductDetail/IRC/LRC-LR2512-01-R250-F/?qs=sGAEpiMZZMtlleCFQhR%2fzQdI2eXWcTquLUG0S9SRxjs%3d)
+
+
