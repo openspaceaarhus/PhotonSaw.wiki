@@ -106,5 +106,8 @@ http://www.klee.dk/catalog/group/nodeid/hepcosimpl
 
 With the crazy high prices of legitimate linear bearings the kits page on buildlog.net is starting to look very attractive, using those parts would mean using a NMEA17 motor for the x-axis, but we have plenty of those, so that's ok: http://www.buildlog.net/cnc_laser/store/2x_kits_and_parts.php
 
+### Mobra
+Mobra has toothed belts and pulleys, but not a whole lot more:
+http://mobra.biz/sw/frontend/show.asp?parent=151030&layout=0
 
 
