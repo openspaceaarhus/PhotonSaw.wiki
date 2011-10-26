@@ -7,7 +7,7 @@ The basic idea is to build a large 80W LASER cutter for OSAA and as a side-effec
 These are the critical main parts of the project:
 
 1. Buy the [[LaserSystem]], 80 Watt CO2 LASER and PSU and play around with it. -Done
-1. Buy [[Optics]]
+1. Buy [[Optics]] - Done
 1. Build [[Mechanics]] (X/Y/Z robot and enclosure)
 1. Build [[Electronics]] (PSUs, Stepper drivers).
 1. Code [[Software]] (g-code interpreter, postscript-to-gcode, access control, web server)
