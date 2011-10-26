@@ -2,7 +2,7 @@ These are the sponsors, sorted by amount, then by date.
 
 <table>
 <tr><th>Sponsor</th><th>Amount</th><th>Paid</th></tr>
-<tr><td>Stibo A/S</td><td>15000</td><td>No</td></tr>
+<tr><td>Stibo A/S</td><td>15000</td><td>yes</td></tr>
 <tr><td>IHA</td><td>4000</td><td>Yes</td></tr>
 <tr><td>Flemming Frandsen</td><td>2567</td><td>Yes</td></tr>
 <tr><td>Christian Perti</td><td>2000</td><td>Yes</td></tr>
