@@ -28,7 +28,7 @@ The laser tube will need water cooling, so for testing and later use I've added 
 
 Keeping the water temperature down to 30 deg is going to be very hard using only radiators and fans, so we might need to build a phase-change chiller, which uses a freezer compressor to keep the reservoir temperature down to 25 deg C.
 
-A cheap and easy way to get a chiller would be to repurpose [http://www.harald-nyborg.dk/merinfo.asp?varenr=5020&n=10](a cheap air conditioner) [possibly a used one](http://www.dba.dk/air-condition-season-air/id-78577329/) so it cools water in stead of air, most of the machine could be left as is, as it would only need to be set to keep the water down to 25 degC. 
+A cheap and easy way to get a chiller would be to repurpose [a cheap air conditioner](http://www.harald-nyborg.dk/merinfo.asp?varenr=5020&n=10) [possibly a used one](http://www.dba.dk/air-condition-season-air/id-78577329/) so it cools water in stead of air, most of the machine could be left as is, as it would only need to be set to keep the water down to 25 degC. 
 
 ###Cooling calculation###
 
