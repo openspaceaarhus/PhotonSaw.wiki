@@ -54,6 +54,8 @@ The new pump only provides 3.5 liter/minute flow, but we have some very long 7mm
 
 At 3.5 liter / minute we go from 25 to 30 degrees water temperature in about 4 minutes of 100% load, it takes about the same time to cool down again, so we think we have about half the cooling capacity we need.
 
+Measuring the input and output temperature along with the flow rate shows that the tube outputs around 275-300 Watt of heat when running at full power.
+
 ##Progress##
 
 * [First demo run](https://plus.google.com/105359218037313894224/posts)
