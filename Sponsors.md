@@ -16,8 +16,7 @@ These are the sponsors, sorted by amount, then by date.
 </table>
 
 ##Targets##
-The target for sponsorships is to find 15000 externally, so far we have 19000, the rest comes from internal sponsors.
+The target for sponsorships was to find 15000 externally, so far we have 19000.
 
-Total sum sponsored: 27267,-
+7767 has been donated by internal sponsors for a total sum of: 26767,-
 
-It is expected that almost all of the internally sponsored money will be returned.
