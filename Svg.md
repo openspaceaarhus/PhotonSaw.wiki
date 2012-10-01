@@ -1,0 +1,13 @@
+This page describes the special considerations you have to take into account when producing an SVG for the PhotonSaw.
+
+* The recommended program to use is Inkscape, because it produces files in a known resolution and that makes everything easier.
+* At the moment only the stroke and the raster content of the file is being processed, this means that fancier elements, such as stroke-style and fill get ignored.
+* Unlike some laser systems that use colors of drawings to indicate a selection of laser parameters, the SVG importer understands, specific css style attributes, so no secondary configuration is needed:
+* photonsaw-speed: The target speed in mm/s
+* photonsaw-power: The power at the target speed in W (so the maximum for an 80 Watt machine is 80)
+* photonsaw-assistair: Turns the assist air on or off, engraving will generally work better without, while cutting must use assist air.
+* photonsaw-passes: The number of passes to make, each path is repeated individually with the same speed and power parameters.
+* The style attributes can be set on a group and thus inherited to all the elements in that group, which makes it easy to only set the parameters once.
+
+When the web interface for managing the machine is complete, all the parameters should be configurable through the browser, but for now each svg must handle parameter settings on its own.
+ 
