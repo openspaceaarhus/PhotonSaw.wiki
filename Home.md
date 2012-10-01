@@ -1,6 +1,11 @@
 This is a quick description of the PhotonSaw project and an index to the rest of the wiki.
 
-The basic idea is to build a large 80W LASER cutter for OSAA and as a side-effect have some fun learning about mechanics, optics, stepper motors, g-code, postscript and lots of other interesting techniques.
+The basic idea is to build a large 80W LASER cutter for OSAA and as a side-effect have some fun learning about mechanics, optics, stepper motors, cooling, svg, g-code, postscript and lots of other interesting techniques.
+
+### Input specifications
+
+The host-based software is designed to be able to import different types of files, but the best and first format implemented is [[SVG]].
+
 
 ### Rough plan of attack
 
