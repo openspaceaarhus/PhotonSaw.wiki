@@ -1,0 +1,12 @@
+
+Notice: This list is only valid for the PhotonSaw as it stands with a broken, misaligned lens, it needs to be redone when the proper lens is fitted.
+
+{|
+! Material !!Thickness !!Power !!Speed !!Passes
+|-
+|   Acrylic    ||   4mm    || 80 || 10 || 2
+|-
+|   balsa      ||   2mm    || 70 || 20 || 2
+|-
+|   balsa      ||  engraving || 5 || 50 || 1
+|}
