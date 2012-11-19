@@ -9,5 +9,10 @@ This page describes the special considerations you have to take into account whe
 * photonsaw-passes: The number of passes to make, each path is repeated individually with the same speed and power parameters.
 * The style attributes can be set on a group and thus inherited to all the elements in that group, which makes it easy to only set the parameters once.
 
+
+Copy-pastable example:
+<g style="photonsaw-speed:20;photonsaw-power:80;photonsaw-assistair:true;photonsaw-passes:3">
+
+
 When the web interface for managing the machine is complete, all the parameters should be configurable through the browser, but for now each svg must handle parameter settings on its own.
  
