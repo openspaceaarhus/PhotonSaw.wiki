@@ -11,3 +11,5 @@ Notice: This list is only valid for the PhotonSaw as it stands with a broken, mi
 |-
 |   Hard masonite  ||  4mm || 80 || 20 || 3
 |}
+
+see [[svg]] for details on passing these arguments to the PSAW
