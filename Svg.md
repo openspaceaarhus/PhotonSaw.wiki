@@ -11,7 +11,10 @@ This page describes the special considerations you have to take into account whe
 
 
 Copy-pastable example:
+
+``` xml
 <g style="photonsaw-speed:20;photonsaw-power:80;photonsaw-assistair:true;photonsaw-passes:3">
+```
 
 
 When the web interface for managing the machine is complete, all the parameters should be configurable through the browser, but for now each svg must handle parameter settings on its own.
