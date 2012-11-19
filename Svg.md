@@ -14,8 +14,10 @@ Copy-pastable example:
 
 ``` xml
 <g style="photonsaw-speed:20;photonsaw-power:80;photonsaw-assistair:true;photonsaw-passes:3">
+your layer data
+</g>
 ```
-
+Layers are read from the svg file (and executed in the PSAW) from lowest to highest (bottom to top).. Think of an artist painting, the paint at the bottom went on first. It's the same with lasers.
 
 When the web interface for managing the machine is complete, all the parameters should be configurable through the browser, but for now each svg must handle parameter settings on its own.
  
