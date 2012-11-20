@@ -7,7 +7,9 @@ This page describes the special considerations you have to take into account whe
 * photonsaw-power: The power at the target speed in W (so the maximum for an 80 Watt machine is 80)
 * photonsaw-assistair: Turns the assist air on or off, engraving will generally work better without, while cutting must use assist air.
 * photonsaw-passes: The number of passes to make, each path is repeated individually with the same speed and power parameters.
-* The style attributes can be set on a group and thus inherited to all the elements in that group, which makes it easy to only set the parameters once.
+* photonsaw-linepitch: The distance between lines in rasters, also the default pixel pitch, will be rounded off to whole steps (0.0375 mm with the current hardware).
+
+The style attributes can be set on a group and thus inherited to all the elements in that group, which makes it easy to only set the parameters once.
 
 
 Copy-pastable example:
