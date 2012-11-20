@@ -17,7 +17,7 @@ Copy-pastable example:
 your layer data
 </g>
 ```
-Layers are read from the svg file (and executed in the PSAW) from lowest to highest (bottom to top).. Think of an artist painting, the paint at the bottom went on first. It's the same with lasers, only slightly more awesome.
+Layers are read from the svg file (and executed in the PSAW) from the top of the file to the bottom. And inkscape writes the topmost layers at the bottom of the file. <b>This means that the highest layer will be lasered last.</b> Think of an artist painting, the paint at the bottom went on first. It's the same with lasers, only slightly more awesome.
 
 When the web interface for managing the machine is complete, all the parameters should be configurable through the browser, but for now each svg must handle parameter settings on its own.
  
