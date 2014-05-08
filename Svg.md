@@ -11,7 +11,7 @@ This page describes the special considerations you have to take into account whe
 
 ### NEW:
 
-* photonsaw-raster-speed: Speed userd for rasterisation (eg of text - used in stead of photonsaw-speed).
+* photonsaw-raster-speed: Speed used for rasterisation (eg of text - used in stead of photonsaw-speed).
 * photonsaw-raster-pitch: In stead of photonsaw-linepitch.
 
 
