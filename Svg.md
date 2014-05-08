@@ -9,6 +9,12 @@ This page describes the special considerations you have to take into account whe
   * photonsaw-passes: The number of passes to make, each path is repeated individually with the same speed and power parameters
   * photonsaw-linepitch: The distance between lines in rasters, also the default pixel pitch, will be rounded off to whole steps (0.0375 mm with the current hardware)
 
+### NEW:
+
+* photonsaw-raster-speed: Speed userd for rasterisation (eg of text - used in stead of photonsaw-speed).
+* photonsaw-raster-pitch: In stead of photonsaw-linepitch.
+
+
 The style attributes can be set on a group and thus inherited to all the elements in that group, which makes it easy to only set the parameters once.
 
 Copy-pastable example:
