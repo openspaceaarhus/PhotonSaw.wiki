@@ -1,6 +1,12 @@
 This is a quick description of the PhotonSaw project and an index to the rest of the wiki.
 
-The basic idea is to build a large 80W LASER cutter for OSAA and as a side-effect have some fun learning about mechanics, optics, stepper motors, cooling, svg, g-code, postscript and lots of other interesting techniques.
+The basic idea is to build a large 80W LASER cutter for OSAA and as a side-effect have some fun learning about mechanics, optics, stepper motors, cooling, svg, g-code, postscript and lots of other interesting techniques
+
+### Current status
+
+For the last couple of years PhotonSaw serial number 0 has been operational at Open Space AArhus, though you have to bring your own computer and run the host-side (java) software yourself.
+
+The current sticking point is to start to implement a simple Angularjs based UI that will allow the machine to be driven from a touch screen on an attached laptop.
 
 ### User manual.
 
