@@ -14,6 +14,7 @@ This page describes the special considerations you have to take into account whe
   * photonsaw-raster-speed: The speed in mm/s to use when rasterizing fill and graphics.
   * photonsaw-raster-pitch: The distance between lines in rasters, also the default pixel pitch, will be rounded off to whole steps (0.0375 mm with the current hardware)
   * photonsaw-scale-power: true or false, default is false, if it's true then the laser power will be scaled down when slowing down the movement to preserve constant power density.
+  * photonsaw-raster-optimization: none, fast, fastest, default is fastest, don't touch this.
 
 The style attributes can be set on a group and thus inherited to all the elements in that group, which makes it easy to only set the parameters once.
 
